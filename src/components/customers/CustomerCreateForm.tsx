@@ -142,7 +142,7 @@ export default function CustomerCreateForm() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="space-y-6"
+      className="space-y-7"
     >
 
       {/* Error */}
@@ -155,7 +155,7 @@ export default function CustomerCreateForm() {
 
       {/* Customer Fields */}
 
-      <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+      <div className="grid grid-cols-1 gap-x-6 gap-y-6 md:grid-cols-2">
 
         {/* First Name */}
 
@@ -259,7 +259,7 @@ export default function CustomerCreateForm() {
 
       {/* Buttons */}
 
-      <div className="flex justify-end gap-3">
+      <div className="flex flex-col-reverse gap-3 border-t border-slate-100 pt-6 sm:flex-row sm:justify-end">
 
         <Button
           type="button"

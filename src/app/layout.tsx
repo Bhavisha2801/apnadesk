@@ -16,9 +16,11 @@ export default function RootLayout({
         <MSWProvider>
           <StoreProvider>
             <div className="min-h-screen bg-gray-50">
+              {/* Fixed Sidebar */}
               <Sidebar />
 
-              <main className="min-h-screen min-w-0 w-[calc(100%-16rem)]">
+              {/* Main Content */}
+              <main className="ml-64 min-h-screen min-w-0">
                 {children}
               </main>
             </div>

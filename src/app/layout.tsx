@@ -17,7 +17,7 @@ export default function RootLayout({
             <div className="flex min-h-screen bg-gray-50">
               <Sidebar />
 
-              <main className="min-w-0 flex-1">
+              <main className="ml-64 min-w-0 flex-1 w-[calc(100%-16rem)]">
                 {children}
               </main>
             </div>
